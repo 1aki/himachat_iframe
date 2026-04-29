@@ -1,3 +1,11 @@
 <!DOCTYPE HTML>
 <head><title>himachat</title></head>
-<body><iframe src="https://himachat.jp" height=960px width=100%></iframe></body>
+<body id="iframes">
+  <script>
+    let obj = document.createElement("iframe")
+    obj.src="https://himachat.jp"
+    obj.height=document.documentElement.clientHeight
+    obj.width=100%
+    document.getElementById("iframes").appendChild(obj)
+  </script>
+</body>
